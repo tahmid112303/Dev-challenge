@@ -1,0 +1,79 @@
+body{
+    background-image: url('Galaxy.jpg');
+    background-size: cover;
+    margin: 0%;
+    padding: 0%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow-y: scroll;
+}
+
+.container{
+    margin-top: 50px;
+    margin-bottom: 50px;
+    width: 1000px;
+    height: auto;
+    background-color: antiquewhite;
+    border: 10px solid rgb(94, 86, 86);
+    border-radius: 10px;
+    padding-bottom: 30px;
+}
+
+#icon{
+    margin: 0 auto;
+    font-size: 3em;
+    padding-top: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+.detail{
+    padding-top: 0%;
+
+}
+.detail p{
+    text-wrap: nowrap;
+    text-align: center;
+    margin-top: 10px;
+    color: gray;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.input{
+    padding-top: 20px;
+    background-color: wheat;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-bottom: 50px;
+    margin-top: 20px;
+    width: 500px;
+    margin: 0% auto;
+    margin-top: 100px;
+    border-radius: 10px;
+    border: none;
+}
+
+.input input{
+    height: 50px;
+    border-radius: 10px;
+    border: none;
+    background-color: white;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+.input input::placeholder{
+    text-align: center;
+}
+.input button{
+    height: 50px;
+    margin-left: 20px;
+    margin-right: 20px;
+    background-color: blue;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
